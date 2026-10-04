@@ -9,6 +9,8 @@
     - "Engineered a sliding-window feature extraction pipeline (~90 features spanning network, DNS-tunneling heuristics, TLS/JA4 fingerprinting, HTTP, and process-lineage signals) producing a versioned, ML-ready dataset with idempotent rebuilds."
     - "Designed and deployed an isolated two-VM attack-emulation lab covering 8 MITRE ATT&CK techniques (SSH brute force, port scanning, DNS tunneling, C2 beaconing, data exfiltration), with safety allow-listing and automated run-metadata capture."
     - "Migrated the persistence layer to SQLAlchemy ORM, modeling 15+ relational tables with cascading foreign keys, deduplication constraints, and composite indexes for efficient time-windowed queries."
+    - "Benchmarked 9 classification algorithms (LightGBM, XGBoost, XGBod, Logistic Regression, HDBSCAN...) under a leak-free, run-grouped evaluation protocol, selecting LightGBM as the first-layer detector with 91.7% recall and a 5.7x PR-AUC gain over a rule-based baseline."
+    - "Prototyped a second detection layer representing each time window as both a connection graph and an event sequence (GraphSAGE, LSTM, 1D-CNN, GRU), extending detection beyond flow-level statistics to structural and temporal representations."
   tags: [eBPF, Tetragon, Python, SQLAlchemy, Alembic, "MITRE ATT&CK", JA4, "Feature Engineering"]
 
 - role: "Full Stack & AI Intern"

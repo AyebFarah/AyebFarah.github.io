@@ -6,6 +6,20 @@ layout: default
   <div class="about-intro">
     <div class="about-copy">
       <h1>{{ page.hero_title }}</h1>
+
+      <figure class="profile-frame mobile-profile{% unless site.author.photo %} is-placeholder{% endunless %}">
+        {% if site.author.photo %}
+        <img
+                src="{{ site.author.photo | relative_url }}"
+                alt="Portrait of {{ site.author.name }}"
+                width="160"
+                height="160"
+                onerror="this.remove(); this.parentElement.classList.add('is-placeholder');"
+        >
+        {% endif %}
+        <div class="profile-placeholder" aria-hidden="true"><span>FA</span></div>
+      </figure>
+
       <div class="kicker">{{ page.hero_kicker }}</div>
       <p class="lead">{{ page.hero_lead }}</p>
       {{ content }}
@@ -40,7 +54,7 @@ layout: default
   <div class="terminal" aria-hidden="true">
     <div class="bar"><span></span><span></span><span></span><div class="name">farah@portfolio summary</div></div>
     <pre><span class="line"><span class="tag">name</span>     Farah Ayeb</span>
-<span class="line"><span class="tag">role</span>     Network Security and ML Engineer, PFE candidate</span>
+<span class="line"><span class="tag">role</span>     Network Security and ML Engineer</span>
 <span class="line"><span class="tag">focus</span>    Threat Detection, AI, Zero Trust architectures</span>
 <span class="line"><span class="tag">stack</span>    Python, C, Kubernetes, PyTorch, Linux networking</span>
 <span class="line"><span class="tag">location</span> {{ site.author.location }}</span>

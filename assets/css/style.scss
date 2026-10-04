@@ -215,43 +215,7 @@ section:last-of-type{margin-bottom:0;}
   transition:transform .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease;
 }
 
-@media (max-width: 980px){
-  .top-nav{display:none;}
-  .menu-btn{display:inline-flex;}
-  .mobile-panel.open{display:block;}
-  .topbar-inner{padding:10px 4vw; min-height:72px;}
-  main{padding:3vh 5vw 8vh;}
 
-  .about-copy h1{
-      font-size:clamp(1.85rem, 8vw, 2.6rem);
-  }
-
-  .about-intro{
-      flex-direction:column;
-      align-items:center;
-      text-align:center;
-  }
-
-  .about-copy{
-      order:1;
-  }
-
-  .profile-frame{
-      order:2;
-      margin-top:24px;
-      width:clamp(132px, 28vw, 180px);
-      height:clamp(132px, 28vw, 180px);
-  }
-
-  .about-meta{
-      text-align:left;
-  }
-
-  .tl-head{
-      flex-direction:column;
-      gap:2px;
-  }
-}
 
 
 .btn.primary:hover{background:#fff; transform:translateY(-1px); text-decoration:none;}
@@ -550,22 +514,29 @@ footer.site-footer{color:var(--muted); font-size:12px; margin-top:40px;}
 @media (pointer: coarse){
   .cursor-glow{display:none;}
 }
+
+
+.profile-frame.mobile-profile{display:none;}
+
 @media (max-width: 980px){
-  .about-intro{
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-  }
+  .top-nav{display:none;}
+  .menu-btn{display:inline-flex;}
+  .mobile-panel.open{display:block;}
+  .topbar-inner{padding:10px 4vw; min-height:72px;}
+  main{padding:3vh 5vw 8vh;}
 
-  .about-copy{
-      order: 1;
-  }
+  .about-copy h1{font-size:clamp(1.85rem, 8vw, 2.6rem);}
+  .about-intro{flex-direction:column; align-items:center; text-align:center;}
+  .about-meta{text-align:left;}
+  .tl-head{flex-direction:column; gap:2px;}
 
-  .profile-frame{
-      order: 2;
-      margin-top: 24px;
-      width: clamp(132px, 28vw, 180px);
-      height: clamp(132px, 28vw, 180px);
+  /* hide the desktop sidebar photo, show the one under the title instead */
+  .about-intro > .profile-frame:not(.mobile-profile){display:none;}
+  .profile-frame.mobile-profile{
+    display:block;
+    margin:20px auto 24px;
+    width:clamp(132px, 28vw, 180px);
+    height:clamp(132px, 28vw, 180px);
   }
 }
 
