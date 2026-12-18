@@ -12,11 +12,19 @@ organisations:
   - "Junior Chamber International (JCI)"
 
 languages:
-  - name: "Arabic"
-    level: "Native"
-  - name: "English"
-    level: "Fluent"
-  - name: "French"
-    level: "Advanced"
-  - name: "Spanish"
-    level: "Basic"
+  - name_en: Arabic
+    name_fr: Arabe
+    level_en: Native
+    level_fr: Langue maternelle
+  - name_en: English
+    name_fr: Anglais
+    level_en: Fluent
+    level_fr: Courant
+  - name_en: French
+    name_fr: Français
+    level_en: Advanced
+    level_fr: Avancé
+  - name_en: Spanish
+    name_fr: Espagnol
+    level_en: Basic
+    level_fr: Notions

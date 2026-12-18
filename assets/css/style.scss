@@ -113,6 +113,38 @@ p{margin:0 0 12px 0; color:var(--muted);}
   transition:color .2s ease, transform .2s ease;
 }
 .topbar-brand:hover{color:#fff; text-decoration:none; transform:translateY(-1px);}
+.topbar-tools{display:flex; align-items:center; gap:10px; flex-shrink:0;}
+.lang-switch{
+  display:inline-flex;
+  align-items:center;
+  padding:3px;
+  border-radius:999px;
+  border:1px solid rgba(230, 234, 239, 0.14);
+  background:rgba(255, 255, 255, 0.045);
+}
+.lang-btn{
+  appearance:none;
+  border:0;
+  background:transparent;
+  color:var(--muted);
+  font-family:var(--sans);
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.06em;
+  padding:7px 11px;
+  border-radius:999px;
+  cursor:pointer;
+  line-height:1;
+}
+.lang-btn:hover{color:#fff;}
+html[lang="en"] .lang-btn[data-set-lang="en"],
+html[lang="fr"] .lang-btn[data-set-lang="fr"]{
+  background:var(--offwhite);
+  color:#121820;
+}
+.lang-fr{display:none;}
+html[lang="fr"] .lang-en{display:none !important;}
+html[lang="fr"] .lang-fr{display:revert;}
 .top-nav{
   display:flex;
   flex-wrap:nowrap;
@@ -260,7 +292,7 @@ section:last-of-type{margin-bottom:0;}
 }
 .terminal .ok{color:#5fd08a;}
 .terminal .warn{color:var(--accent-strong);}
-.terminal .tag{color:#8eb5d9;}
+.terminal .tag{color:#8eb5d9; display:inline-block; min-width:11ch;}
 .terminal .line{
   opacity:0; animation:reveal .4s ease forwards;
 }
@@ -400,6 +432,16 @@ section:last-of-type{margin-bottom:0;}
 .spotlight .link-row{margin-top:6px; font-size:13.5px;}
 
 /* ---------- projects stack ---------- */
+.category-block + .category-block{margin-top:42px;}
+.category-title{
+  font-family:var(--sans);
+  font-weight:600;
+  font-size:13px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin:0 0 14px;
+}
 .proj-stack{display:flex; flex-direction:column; gap:18px; margin-top:8px;}
 .card{
   border:1px solid var(--border);
@@ -423,6 +465,8 @@ section:last-of-type{margin-bottom:0;}
 .project-detail .back-link{display:inline-block; margin-bottom:26px; font-size:13.5px;}
 .project-detail h1{font-size:28px; margin-bottom:14px;}
 .project-detail .flag{font-size:12px; color:var(--accent); margin-bottom:10px;}
+.project-summary{font-size:clamp(15px, 1.15vw, 17px); color:var(--text); margin:18px 0 8px;}
+.source-note{font-size:13px; color:var(--accent); margin:0 0 8px;}
 .project-detail .body-copy{font-size:clamp(14px, 1.1vw, 16px); color:var(--muted); margin:20px 0;}
 .project-detail .body-copy p{max-width:none;}
 
@@ -510,6 +554,7 @@ footer.site-footer{color:var(--muted); font-size:12px; margin-top:40px;}
   color:#121820;
   text-decoration:none;
 }
+.mobile-panel .lang-switch{margin:0 0 16px;}
 .mobile-panel .socials{display:flex; gap:16px; margin-top:20px; padding:0 8px;}
 @media (pointer: coarse){
   .cursor-glow{display:none;}

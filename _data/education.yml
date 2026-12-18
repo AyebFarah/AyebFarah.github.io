@@ -1,9 +1,17 @@
-- degree: "Engineering Degree, Computer Networks and Telecommunications"
-  school: "National Institute of Applied Science and Technology (INSAT)"
-  dates: "Sep 2024 to Present"
-  coursework: "Data Science, Statistics, Computer Networks, Deep Learning, Web Development, Database Systems, Cloud, Big Data, Business Intelligence."
+- degree_en: "Engineering Degree, Computer Networks and Telecommunications"
+  degree_fr: "Diplôme d'ingénieure, réseaux informatiques et télécommunications"
+  school_en: "National Institute of Applied Science and Technology (INSAT)"
+  school_fr: "Institut national des sciences appliquées et de technologie (INSAT)"
+  dates_en: Sep 2024 to Present
+  dates_fr: sept. 2024 à aujourd'hui
+  coursework_en: "Data Science, Statistics, Computer Networks, Deep Learning, Web Development, Database Systems, Cloud, Big Data, Business Intelligence."
+  coursework_fr: "Science des données, statistiques, réseaux informatiques, deep learning, développement web, bases de données, cloud, Big Data, informatique décisionnelle."
 
-- degree: "Pre-Engineering Program"
-  school: "National Institute of Applied Science and Technology (INSAT)"
-  dates: "Sep 2022 to Jun 2024"
-  coursework: "Calculus, Linear Algebra, Algorithms & Data Structures, Probability & Statistics, Physics & Thermodynamics."
+- degree_en: Pre-Engineering Program
+  degree_fr: Cycle préparatoire
+  school_en: "National Institute of Applied Science and Technology (INSAT)"
+  school_fr: "Institut national des sciences appliquées et de technologie (INSAT)"
+  dates_en: Sep 2022 to Jun 2024
+  dates_fr: sept. 2022 à juin 2024
+  coursework_en: "Calculus, Linear Algebra, Algorithms & Data Structures, Probability & Statistics, Physics & Thermodynamics."
+  coursework_fr: "Analyse, algèbre linéaire, algorithmes et structures de données, probabilités et statistiques, physique et thermodynamique."

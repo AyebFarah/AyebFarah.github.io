@@ -1,72 +1,78 @@
-- group: "Cybersecurity & Networks"
+- group_en: Cybersecurity & Networks
+  group_fr: Cybersécurité et réseaux
   items:
-    - Zero-Trust Architecture
-    - Network Security
-    - Intrusion Detection Systems (IDS)
-    - Threat Detection
-    - Anomaly Detection
-    - Security Monitoring
-    - MITRE ATT&CK
-    - Wireshark
-    - Suricata
-    - Open5GS
-    - UERANSIM
-    - Mininet
-    - Open vSwitch (OVS)
-    - Linux
+    - { en: Zero-Trust Architecture, fr: Architecture Zero Trust }
+    - { en: Network Security, fr: Sécurité des réseaux }
+    - { en: Intrusion Detection Systems (IDS), fr: Systèmes de détection d'intrusion (IDS) }
+    - { en: Threat Detection, fr: Détection de menaces }
+    - { en: Anomaly Detection, fr: Détection d'anomalies }
+    - { en: Security Monitoring, fr: Supervision de sécurité }
+    - { en: MITRE ATT&CK, fr: MITRE ATT&CK }
+    - { en: Wireshark, fr: Wireshark }
+    - { en: Suricata, fr: Suricata }
+    - { en: Open5GS, fr: Open5GS }
+    - { en: UERANSIM, fr: UERANSIM }
+    - { en: Mininet, fr: Mininet }
+    - { en: Open vSwitch (OVS), fr: Open vSwitch (OVS) }
+    - { en: Linux, fr: Linux }
 
-- group: "Artificial Intelligence & Data"
+- group_en: Artificial Intelligence & Data
+  group_fr: Intelligence artificielle et données
   items:
-    - Machine Learning
-    - Natural Language Processing (NLP)
-    - Feature Engineering
-    - Clustering
-    - Data Analysis
-    - Exploratory Data Analysis (EDA)
-    - Information Retrieval
-    - Embeddings
-    - Pgvector
+    - { en: Machine Learning, fr: Machine Learning }
+    - { en: Natural Language Processing (NLP), fr: Traitement automatique du langage (NLP) }
+    - { en: Feature Engineering, fr: Ingénierie des caractéristiques }
+    - { en: Clustering, fr: Clustering }
+    - { en: Data Analysis, fr: Analyse de données }
+    - { en: Exploratory Data Analysis (EDA), fr: Analyse exploratoire des données (EDA) }
+    - { en: Information Retrieval, fr: Recherche d'information }
+    - { en: Embeddings, fr: Plongements }
+    - { en: Pgvector, fr: Pgvector }
 
-- group: "Backend & Software Engineering"
+- group_en: Backend & Software Engineering
+  group_fr: Backend et génie logiciel
   items:
-    - Python
-    - Java
-    - C
-    - C++
-    - FastAPI
-    - SQLAlchemy
-    - REST APIs
-    - JWT Authentication
-    - Angular
-    - PostgreSQL
-    - MySQL
-    - Alembic
+    - { en: Python, fr: Python }
+    - { en: Java, fr: Java }
+    - { en: C, fr: C }
+    - { en: C++, fr: C++ }
+    - { en: FastAPI, fr: FastAPI }
+    - { en: SQLAlchemy, fr: SQLAlchemy }
+    - { en: REST APIs, fr: API REST }
+    - { en: JWT Authentication, fr: Authentification JWT }
+    - { en: Angular, fr: Angular }
+    - { en: PostgreSQL, fr: PostgreSQL }
+    - { en: MySQL, fr: MySQL }
+    - { en: Alembic, fr: Alembic }
 
-- group: "Big Data & Cloud Technologies"
+- group_en: Big Data & Cloud Technologies
+  group_fr: Big Data et technologies cloud
   items:
-    - Apache Hadoop
-    - HDFS
-    - YARN
-    - Apache Spark
-    - HBase
-    - Distributed Computing
-    - Docker
-    - Kubernetes
+    - { en: Apache Hadoop, fr: Apache Hadoop }
+    - { en: HDFS, fr: HDFS }
+    - { en: YARN, fr: YARN }
+    - { en: Apache Spark, fr: Apache Spark }
+    - { en: HBase, fr: HBase }
+    - { en: Distributed Computing, fr: Calcul distribué }
+    - { en: Docker, fr: Docker }
+    - { en: Kubernetes, fr: Kubernetes }
 
-- group: "Tools & Platforms"
+- group_en: Tools & Platforms
+  group_fr: Outils et plateformes
   items:
-    - Git
-    - GitHub
-    - Grafana
-    - Prometheus
-    - Maven
-    - Jupyter Notebook
+    - { en: Git, fr: Git }
+    - { en: GitHub, fr: GitHub }
+    - { en: Grafana, fr: Grafana }
+    - { en: Prometheus, fr: Prometheus }
+    - { en: Maven, fr: Maven }
+    - { en: Jupyter Notebook, fr: Jupyter Notebook }
 
-- group: "Professional Skills"
+- group_en: Professional Skills
+  group_fr: Compétences professionnelles
   items:
-    - Problem Solving
-    - Critical Thinking
-    - Teamwork
-    - Communication
-    - Adaptability
-    - Creativity
+    - { en: Problem Solving, fr: Résolution de problèmes }
+    - { en: Critical Thinking, fr: Esprit critique }
+    - { en: Teamwork, fr: Travail d'équipe }
+    - { en: Communication, fr: Communication }
+    - { en: Adaptability, fr: Adaptabilité }
+    - { en: Creativity, fr: Créativité }

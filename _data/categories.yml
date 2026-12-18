@@ -1,0 +1,16 @@
+# Order is the order of the groups on the home page.
+- id: cybersecurity
+  title_en: Cybersecurity & Networks
+  title_fr: Cybersécurité et réseaux
+
+- id: ai
+  title_en: Artificial Intelligence
+  title_fr: Intelligence artificielle
+
+- id: computer-vision
+  title_en: Computer Vision
+  title_fr: Vision par ordinateur
+
+- id: big-data
+  title_en: Big Data
+  title_fr: Big Data

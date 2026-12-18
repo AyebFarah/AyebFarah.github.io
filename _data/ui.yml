@@ -1,0 +1,102 @@
+# Interface copy. Project summaries live in project_catalog.yml.
+en:
+  nav_about: About
+  nav_experience: Experience
+  nav_projects: Projects
+  nav_skills: Skills
+  nav_education: Education
+  nav_contact: Contact
+  section_about: About
+  section_experience: Experience
+  section_projects: Projects
+  section_skills: Skills
+  section_education: Education
+  hero_title: "Hello, I'm Farah Ayeb"
+  hero_kicker: Security Network and AI Engineer
+  hero_p1: "I'm a final-year Computer Networks and Telecommunications engineering student at INSAT, specializing in the overlap between Network Security, Machine Learning and AI."
+  hero_p2: Passionate about leveraging technology to solve complex problems and continuously expanding my technical expertise.
+  hero_p3: "I'm currently looking for an End of Studies internship where I can contribute to innovative projects while further developing my skills in a professional environment."
+  about_extra: "Outside of coursework, I've interned across cybersecurity, AI, and network engineering: building an eBPF-based threat detection pipeline, shipping a full-stack ML recommendation product, and designing Zero-Trust architectures for both microservices and 5G core networks."
+  meta_based: "Based in"
+  meta_focus: Focus
+  meta_focus_value: "Network security, AI, Systems Programming"
+  meta_languages: Languages
+  meta_currently: Currently
+  meta_currently_value: "Final-year engineering student, INSAT"
+  cta_contact: Get in touch
+  term_name: name
+  term_role: role
+  term_role_value: Network Security and ML Engineer
+  term_focus: focus
+  term_focus_value: "Threat Detection, AI, Zero Trust architectures"
+  term_stack: stack
+  term_location: location
+  term_status: status
+  term_status_value: Open to End of Studies Internships
+  term_contact: contact
+  certifications: Certifications
+  organisations: Organisations
+  coursework: "Coursework:"
+  contact_title: "Let's talk."
+  contact_body: "I'm looking for a PFE internship where I can keep working on Network Security and AI. If that overlaps with what your team is building, I'd like to hear from you."
+  email_me: Email me
+  read_more: Read more
+  view_repo: View repo
+  live_site: Live site
+  back_projects: "← Back to projects"
+  back_home: "← Back to home"
+  view_github: "View repository on GitHub ↗"
+  location: "Tunis, Tunisia"
+  other_projects: Other projects
+  note_repo_fr: The notes below come from the GitHub repository and are written in French.
+
+fr:
+  nav_about: À propos
+  nav_experience: Expérience
+  nav_projects: Projets
+  nav_skills: Compétences
+  nav_education: Formation
+  nav_contact: Contact
+  section_about: À propos
+  section_experience: Expérience
+  section_projects: Projets
+  section_skills: Compétences
+  section_education: Formation
+  hero_title: Bonjour, je suis Farah Ayeb
+  hero_kicker: Ingénieure en sécurité des réseaux et en IA
+  hero_p1: "Je suis étudiante en dernière année d'ingénierie en réseaux informatiques et télécommunications à l'INSAT, à la croisée de la sécurité des réseaux, du machine learning et de l'IA."
+  hero_p2: J'aime utiliser la technologie pour résoudre des problèmes complexes et continuer à élargir mon expertise technique.
+  hero_p3: Je recherche un stage de fin d'études où je pourrai contribuer à des projets innovants tout en développant mes compétences dans un cadre professionnel.
+  about_extra: "En dehors des cours, j'ai effectué des stages en cybersécurité, en IA et en ingénierie réseau : construction d'un pipeline de détection de menaces basé sur eBPF, livraison d'un produit de recommandation full stack en machine learning, et conception d'architectures Zero Trust pour des microservices et pour un cœur de réseau 5G."
+  meta_based: Basée à
+  meta_focus: Domaines
+  meta_focus_value: "Sécurité des réseaux, IA, programmation système"
+  meta_languages: Langues
+  meta_currently: Actuellement
+  meta_currently_value: "Étudiante ingénieure en dernière année, INSAT"
+  cta_contact: Me contacter
+  term_name: nom
+  term_role: rôle
+  term_role_value: Ingénieure en sécurité des réseaux et ML
+  term_focus: axes
+  term_focus_value: "Détection de menaces, IA, architectures Zero Trust"
+  term_stack: stack
+  term_location: lieu
+  term_status: statut
+  term_status_value: Ouverte aux stages de fin d'études
+  term_contact: contact
+  certifications: Certifications
+  organisations: Organisations
+  coursework: "Cours :"
+  contact_title: Échangeons.
+  contact_body: "Je recherche un stage de fin d'études (PFE) pour continuer à travailler sur la sécurité des réseaux et l'IA. Si cela rejoint ce que votre équipe construit, je serais ravie d'en discuter."
+  email_me: M'écrire
+  read_more: Lire la suite
+  view_repo: Voir le dépôt
+  live_site: Site en ligne
+  back_projects: "← Retour aux projets"
+  back_home: "← Retour à l'accueil"
+  view_github: "Voir le dépôt sur GitHub ↗"
+  location: "Tunis, Tunisie"
+  other_projects: Autres projets
+  note_repo_en: Les notes ci-dessous viennent du dépôt GitHub et sont rédigées en anglais.

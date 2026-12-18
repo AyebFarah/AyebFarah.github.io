@@ -7,6 +7,10 @@ project pages are never overwritten.
 
 A repo is included when it is public, not a fork, not archived, and has a
 description or a README. Names listed in _data/portfolio_sync.yml are skipped.
+
+The text shown on the site is not this GitHub description. English and French
+summaries, titles, and categories live in _data/project_catalog.yml. Add a row
+there when a new repository should read correctly in both languages.
 """
 
 import json

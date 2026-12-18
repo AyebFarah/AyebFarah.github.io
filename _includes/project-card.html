@@ -1,13 +1,19 @@
+{%- assign repo = include.project.github | split: "/" | last -%}
+{%- if include.meta -%}
+  {%- assign meta = include.meta -%}
+{%- else -%}
+  {%- assign meta = site.data.project_catalog | where: "repo", repo | first -%}
+{%- endif -%}
 <div class="card">
-  <h3>{{ include.project.title }}</h3>
-  <p>{{ include.project.excerpt }}</p>
+  <h3><span class="lang-en">{{ meta.title_en | default: include.project.title }}</span><span class="lang-fr">{{ meta.title_fr | default: include.project.title }}</span></h3>
+  <p><span class="lang-en">{{ meta.description_en | default: include.project.excerpt }}</span><span class="lang-fr">{{ meta.description_fr | default: include.project.excerpt }}</span></p>
   <div class="link-row">
-    <a href="{{ include.project.url | relative_url }}">Read more</a>
+    <a href="{{ include.project.url | relative_url }}">{% include t.html key="read_more" %}</a>
     {% if include.project.github %}
-      &nbsp;|&nbsp;<a href="{{ include.project.github }}" target="_blank" rel="noopener">View repo &#8599;</a>
+      &nbsp;|&nbsp;<a href="{{ include.project.github }}" target="_blank" rel="noopener">{% include t.html key="view_repo" %} &#8599;</a>
     {% endif %}
     {% if include.project.homepage %}
-      &nbsp;|&nbsp;<a href="{{ include.project.homepage }}" target="_blank" rel="noopener">Live site &#8599;</a>
+      &nbsp;|&nbsp;<a href="{{ include.project.homepage }}" target="_blank" rel="noopener">{% include t.html key="live_site" %} &#8599;</a>
     {% endif %}
   </div>
   <div class="tags">

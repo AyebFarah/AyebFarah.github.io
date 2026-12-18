@@ -1,0 +1,231 @@
+# Shown on the site in the language the reader picked.
+# `repo` is the GitHub repository name (the last part of the project github URL).
+# `source_lang` is the language of the long write-up: en, fr, or both.
+# A repository that is not listed here still appears, under Other projects,
+# with its GitHub text in both languages until you add an entry.
+- repo: ebpf-ml-threat-detector
+  category: cybersecurity
+  order: 1
+  source_lang: both
+  title_en: eBPF ML Threat Detector
+  title_fr: Détecteur de menaces eBPF et ML
+  description_en: >-
+    An end-to-end pipeline that watches a Linux host at the kernel level,
+    correlates telemetry into per-connection records, and feeds a tiered
+    detector from statistical classifiers up to graph and sequence models.
+  description_fr: >-
+    Pipeline de bout en bout qui observe un hôte Linux au niveau du noyau,
+    corrèle la télémétrie en enregistrements par connexion, puis alimente
+    un détecteur à plusieurs niveaux, des classifieurs statistiques jusqu'aux
+    modèles de graphes et de séquences.
+  flag_en: "Personal / internship project, ongoing"
+  flag_fr: "Projet personnel et de stage, en cours"
+  highlights_en:
+    - "Kernel-level collectors for process, DNS, TLS, TCP, HTTP, SSH, file, and privilege events via Tetragon."
+    - "Deterministic deduplication and a composite-indexed schema built for fast time-windowed queries."
+    - "An isolated two-VM attack lab emulating 8 MITRE ATT&CK techniques for labeled, ground-truth data."
+  highlights_fr:
+    - "Collecteurs au niveau du noyau pour les événements de processus, DNS, TLS, TCP, HTTP, SSH, fichiers et privilèges, via Tetragon."
+    - "Déduplication déterministe et schéma à index composites, conçu pour des requêtes rapides sur des fenêtres temporelles."
+    - "Laboratoire d'attaque isolé sur deux machines virtuelles, qui reproduit 8 techniques MITRE ATT&CK pour obtenir des données étiquetées."
+
+- repo: Zero-trust-microservices-Project
+  category: cybersecurity
+  order: 2
+  source_lang: both
+  title_en: Zero-Trust Security for Microservices
+  title_fr: Sécurité Zero Trust pour microservices
+  description_en: >-
+    A Zero Trust platform for microservices, with real-time trust evaluation,
+    dynamic isolation of compromised services, and policy-based access control
+    on Kubernetes, Istio, Keycloak, OPA, and Falco.
+  description_fr: >-
+    Plateforme Zero Trust pour microservices : évaluation de la confiance en
+    temps réel, isolement dynamique des services compromis et contrôle d'accès
+    par politiques, sur Kubernetes, Istio, Keycloak, OPA et Falco.
+
+- repo: MultiAgentsProject
+  category: cybersecurity
+  order: 3
+  source_lang: both
+  title_en: Distributed Network Anomaly Detection Using Mobile Agents
+  title_fr: Détection distribuée d'anomalies réseau par agents mobiles
+  description_en: >-
+    A distributed monitoring system in which local and central agents detect
+    CPU overload, bandwidth saturation, and coordinated attacks, then store
+    and visualize the alerts.
+  description_fr: >-
+    Système de supervision distribué dans lequel des agents locaux et centraux
+    détectent la surcharge CPU, la saturation de bande passante et les attaques
+    coordonnées, puis stockent et visualisent les alertes.
+
+- repo: 3GPP_5G_RAG
+  category: ai
+  order: 1
+  source_lang: en
+  title_en: 3GPP 5G RAG
+  title_fr: 3GPP 5G RAG
+  description_en: >-
+    A citation-grounded RAG chatbot for 5G, built on 3GPP Release 18
+    specifications. It routes questions, mixes dense and BM25 search, reranks
+    passages, and answers with a local Qwen 2.5 model that cites its sources
+    or refuses.
+  description_fr: >-
+    Chatbot RAG ancré dans les sources pour la 5G, construit sur les
+    spécifications 3GPP Release 18. Il oriente les questions, combine recherche
+    dense et BM25, réordonne les passages, puis répond avec un modèle local
+    Qwen 2.5 qui cite ses sources ou refuse de répondre.
+
+- repo: ICBHI-Respiratory-Sound-Classification
+  category: ai
+  order: 2
+  source_lang: fr
+  title_en: ICBHI Respiratory Sound Classification
+  title_fr: Classification de sons respiratoires (ICBHI)
+  description_en: >-
+    Comparison of three audio models, PANNs CNN6 with a BiGRU, EfficientNet-B0,
+    and an Audio Spectrogram Transformer, that classify respiratory cycles into
+    four classes on ICBHI 2017. Best ICBHI score: 0.6835 with the transformer.
+  description_fr: >-
+    Comparaison de trois modèles audio, PANNs CNN6 avec un BiGRU, EfficientNet-B0
+    et un Audio Spectrogram Transformer, pour classer les cycles respiratoires
+    en quatre catégories sur ICBHI 2017. Meilleur score ICBHI : 0,6835 avec le transformer.
+
+- repo: Deep-Learning
+  category: ai
+  order: 3
+  source_lang: en
+  title_en: Deep Learning
+  title_fr: Deep Learning
+  description_en: >-
+    A comparative study of deep learning architectures for classification:
+    perceptrons, fully connected networks, CNNs, RNNs, LSTMs, and GRUs, plus
+    word embeddings from GloVe, Word2Vec, and FastText.
+  description_fr: >-
+    Étude comparative d'architectures de deep learning pour la classification :
+    perceptrons, réseaux pleinement connectés, CNN, RNN, LSTM et GRU, ainsi
+    que des plongements de mots issus de GloVe, Word2Vec et FastText.
+
+- repo: HousePricing-BasedOnAI
+  category: ai
+  order: 4
+  source_lang: both
+  title_en: "Real Estate Price Prediction, Tunisia"
+  title_fr: "Prédiction des prix immobiliers, Tunisie"
+  description_en: >-
+    An end-to-end machine learning pipeline that predicts real-estate prices
+    in Tunisia, from web scraping and feature engineering through model training.
+  description_fr: >-
+    Pipeline de machine learning de bout en bout qui prédit les prix de
+    l'immobilier en Tunisie, du scraping web et de l'ingénierie des
+    caractéristiques jusqu'à l'entraînement des modèles.
+
+- repo: Nightshift
+  category: ai
+  order: 5
+  source_lang: en
+  title_en: Nightshift
+  title_fr: Nightshift
+  description_en: >-
+    A design for an AI operations agent that watches Kubernetes clusters,
+    warns before failures, applies a short allowlist of safe fixes, and asks
+    a person before any risky change.
+  description_fr: >-
+    Conception d'un agent d'exploitation assisté par IA qui surveille des
+    clusters Kubernetes, alerte avant les pannes, applique une courte liste
+    de corrections sûres et demande une validation humaine avant tout
+    changement risqué.
+
+- repo: Multi-Object-Tracking
+  category: computer-vision
+  order: 1
+  source_lang: en
+  title_en: Multi-Object Tracking
+  title_fr: Suivi multi-objets
+  description_en: >-
+    A multi-object tracking pipeline that pairs YOLO26 with Deep OC-SORT,
+    compares three trackers on MOT17, and studies re-identification and
+    camera-motion compensation on real video.
+  description_fr: >-
+    Pipeline de suivi multi-objets qui associe YOLO26 et Deep OC-SORT, compare
+    trois algorithmes de suivi sur MOT17, et étudie la ré-identification ainsi
+    que la compensation du mouvement de caméra sur une vidéo réelle.
+
+- repo: Estimation_du_flux_optique
+  category: computer-vision
+  order: 2
+  source_lang: fr
+  title_en: Optical Flow Estimation
+  title_fr: Estimation du flux optique
+  description_en: >-
+    A comparison of three deep models for optical flow, RAFT, MemFlow, and
+    FreeFlow, covering their architectures and an evaluation on a real video
+    and the Middlebury benchmark for accuracy, photometric error, inference
+    time, and GPU memory, in PyTorch.
+  description_fr: >-
+    Comparaison de trois modèles profonds pour le flux optique, RAFT, MemFlow
+    et FreeFlow : architectures et évaluation sur une vidéo réelle et le banc
+    Middlebury, selon la précision, l'erreur photométrique, le temps
+    d'inférence et la mémoire GPU, avec PyTorch.
+
+- repo: SuperGlobal-sur-Corel-1000
+  category: computer-vision
+  order: 3
+  source_lang: fr
+  title_en: SuperGlobal on Corel-1000
+  title_fr: SuperGlobal sur Corel-1000
+  description_en: >-
+    An adaptation of SuperGlobal for content-based image retrieval on
+    Corel-1000, using global visual descriptors, ResNet-50, GeM pooling, and
+    ArcFace, scored with mAP, precision, recall, and inference time.
+  description_fr: >-
+    Adaptation de SuperGlobal pour la recherche d'images par le contenu sur
+    Corel-1000, avec des descripteurs visuels globaux, ResNet-50, un pooling
+    GeM et ArcFace, évaluée par la mAP, la précision, le rappel et le temps
+    d'inférence.
+
+- repo: Content-Based-Image-Retrieval
+  category: computer-vision
+  order: 4
+  source_lang: en
+  title_en: Content-Based Image Retrieval
+  title_fr: Recherche d'images par le contenu
+  description_en: >-
+    Content-based image retrieval on Corel collections, built three ways:
+    global color, texture, and shape descriptors; Harris keypoints with SIFT;
+    and deep embeddings from VGG16, ResNet50, and a convolutional autoencoder.
+  description_fr: >-
+    Recherche d'images par le contenu sur des collections Corel, selon trois
+    approches : descripteurs globaux de couleur, de texture et de forme ;
+    points d'intérêt de Harris avec SIFT ; et plongements profonds issus de
+    VGG16, ResNet50 et d'un autoencodeur convolutionnel.
+
+- repo: Image-Processing
+  category: computer-vision
+  order: 5
+  source_lang: en
+  title_en: Image Processing
+  title_fr: Traitement d'images
+  description_en: >-
+    An applied computer-vision project on enhancement, histogram equalization,
+    retinal images, edge detection, and segmentation, with quantitative quality
+    and segmentation metrics.
+  description_fr: >-
+    Projet appliqué de vision par ordinateur sur le rehaussement, l'égalisation
+    d'histogramme, les images rétiniennes, la détection de contours et la
+    segmentation, avec des métriques quantitatives de qualité et de segmentation.
+
+- repo: chicago-energy-bigdata
+  category: big-data
+  order: 1
+  source_lang: both
+  title_en: "Chicago Energy Benchmarking — Big Data Analysis"
+  title_fr: "Benchmarking énergétique de Chicago — analyse Big Data"
+  description_en: >-
+    A distributed analytics stack on Hadoop, Spark, and HBase that processes
+    Chicago's energy benchmarking data, from large-scale jobs to queries and
+    charts of consumption and emissions.
+  description_fr: >-
+    Chaîne d'analyse distribuée sur Hadoop, Spark et HBase pour les données de
+    benchmarking énergétique de Chicago, des traitements à grande échelle
+    jusqu'aux requêtes et aux graphiques de consommation et d'émissions.

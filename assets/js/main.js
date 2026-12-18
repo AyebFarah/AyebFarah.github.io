@@ -3,6 +3,42 @@ var panel = document.getElementById('mobilePanel');
 var topbar = document.querySelector('.topbar');
 var navLinks = document.querySelectorAll('[data-section]');
 
+function currentLang() {
+  return document.documentElement.lang === 'fr' ? 'fr' : 'en';
+}
+
+function menuLabel(open) {
+  var lang = currentLang();
+  if (!menuBtn) return open ? 'Close' : 'Menu';
+  var key = (open ? 'data-label-open-' : 'data-label-closed-') + lang;
+  return menuBtn.getAttribute(key) || (open ? 'Close' : 'Menu');
+}
+
+function applyLang(lang, persist) {
+  document.documentElement.lang = lang;
+  if (persist) {
+    try { localStorage.setItem('portfolio-lang', lang); } catch (e) {}
+  }
+  document.querySelectorAll('.lang-btn').forEach(function (btn) {
+    var on = btn.getAttribute('data-set-lang') === lang;
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  var title = document.querySelector('title');
+  if (title) {
+    var next = title.getAttribute('data-title-' + lang);
+    if (next) title.textContent = next;
+  }
+  if (menuBtn && panel) menuBtn.textContent = menuLabel(panel.classList.contains('open'));
+}
+
+document.querySelectorAll('.lang-btn').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    applyLang(btn.getAttribute('data-set-lang'), true);
+  });
+});
+
+applyLang(currentLang(), false);
+
 function sectionIdFromLink(link) {
   return link.getAttribute('data-section') || (link.hash || '').replace('#', '');
 }
@@ -27,7 +63,7 @@ function scrollToSection(id) {
 if (menuBtn && panel) {
   menuBtn.addEventListener('click', function () {
     var open = panel.classList.toggle('open');
-    menuBtn.textContent = open ? 'Close' : 'Menu';
+    menuBtn.textContent = menuLabel(open);
     menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
 }
@@ -40,7 +76,7 @@ navLinks.forEach(function (a) {
     if (panel) {
       panel.classList.remove('open');
       if (menuBtn) {
-        menuBtn.textContent = 'Menu';
+        menuBtn.textContent = menuLabel(false);
         menuBtn.setAttribute('aria-expanded', 'false');
       }
     }

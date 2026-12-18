@@ -1,10 +1,20 @@
 ---
 layout: default
 ---
+{%- assign repo = page.github | split: "/" | last -%}
+{%- assign meta = site.data.project_catalog | where: "repo", repo | first -%}
 <section class="project-detail">
-  <a class="back-link" href="{{ '/' | relative_url }}#work">&larr; Back to projects</a>
-  {% if page.flag %}<div class="flag">{{ page.flag }}</div>{% endif %}
-  <h1>{{ page.title }}</h1>
+  <a class="back-link" href="{{ '/' | relative_url }}#work">{% include t.html key="back_projects" %}</a>
+  {% if meta.flag_en or page.flag %}
+  <div class="flag">
+    {% if meta.flag_en %}
+      <span class="lang-en">{{ meta.flag_en }}</span><span class="lang-fr">{{ meta.flag_fr }}</span>
+    {% else %}
+      <span class="lang-en">{{ page.flag }}</span><span class="lang-fr">{{ page.flag | replace: "Updated ", "Mis à jour le " }}</span>
+    {% endif %}
+  </div>
+  {% endif %}
+  <h1><span class="lang-en">{{ meta.title_en | default: page.title }}</span><span class="lang-fr">{{ meta.title_fr | default: page.title }}</span></h1>
   <div class="tags">
     {% for tag in page.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
   </div>
@@ -14,21 +24,39 @@ layout: default
     {% endfor %}</div>
   {% endif %}
 
-  {% if page.highlights %}
+  {% if meta.highlights_en %}
+  <ul>
+    {% for point in meta.highlights_en %}
+    <li><span class="lang-en">{{ point }}</span><span class="lang-fr">{{ meta.highlights_fr[forloop.index0] }}</span></li>
+    {% endfor %}
+  </ul>
+  {% elsif page.highlights %}
   <ul>
     {% for point in page.highlights %}<li>{{ point }}</li>{% endfor %}
   </ul>
   {% endif %}
 
+  {% if meta.source_lang == "both" %}
   <div class="body-copy">
     {{ content }}
   </div>
+  {% else %}
+  <p class="project-summary"><span class="lang-en">{{ meta.description_en | default: page.excerpt }}</span><span class="lang-fr">{{ meta.description_fr | default: page.excerpt }}</span></p>
+  {% if meta.source_lang == "fr" %}
+  <p class="source-note lang-en">{{ site.data.ui.en.note_repo_fr }}</p>
+  {% elsif meta.source_lang == "en" %}
+  <p class="source-note lang-fr">{{ site.data.ui.fr.note_repo_en }}</p>
+  {% endif %}
+  <div class="body-copy">
+    {{ content }}
+  </div>
+  {% endif %}
 
   {% if page.github or page.homepage %}
   <p>
-    {% if page.github %}<a href="{{ page.github }}" target="_blank" rel="noopener">View repository on GitHub &#8599;</a>{% endif %}
+    {% if page.github %}<a href="{{ page.github }}" target="_blank" rel="noopener">{% include t.html key="view_github" %}</a>{% endif %}
     {% if page.github and page.homepage %} &nbsp;|&nbsp; {% endif %}
-    {% if page.homepage %}<a href="{{ page.homepage }}" target="_blank" rel="noopener">Live site &#8599;</a>{% endif %}
+    {% if page.homepage %}<a href="{{ page.homepage }}" target="_blank" rel="noopener">{% include t.html key="live_site" %} &#8599;</a>{% endif %}
   </p>
   {% endif %}
 </section>

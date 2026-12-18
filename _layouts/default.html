@@ -3,7 +3,38 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} | {{ site.tagline }}{% endif %}</title>
+{%- assign repo = page.github | split: "/" | last -%}
+{%- assign meta = site.data.project_catalog | where: "repo", repo | first -%}
+{%- if page.title -%}
+  {%- assign doc_en = meta.title_en | default: page.title -%}
+  {%- assign doc_fr = meta.title_fr | default: page.title_fr | default: doc_en -%}
+{%- else -%}
+  {%- assign doc_en = site.title | append: " | " | append: site.tagline -%}
+  {%- assign doc_fr = doc_en -%}
+{%- endif -%}
+{%- unless doc_en contains site.title -%}
+  {%- assign doc_en = doc_en | append: " | " | append: site.title -%}
+{%- endunless -%}
+{%- unless doc_fr contains site.title -%}
+  {%- assign doc_fr = doc_fr | append: " | " | append: site.title -%}
+{%- endunless -%}
+<title data-title-en="{{ doc_en | escape }}" data-title-fr="{{ doc_fr | escape }}">{{ doc_en | escape }}</title>
+<script>
+(function () {
+  var lang = "en";
+  try {
+    var saved = localStorage.getItem("portfolio-lang");
+    if (saved === "fr" || saved === "en") lang = saved;
+    else if ((navigator.language || "").toLowerCase().indexOf("fr") === 0) lang = "fr";
+  } catch (e) {}
+  document.documentElement.lang = lang;
+  var title = document.querySelector("title");
+  if (title) {
+    var next = title.getAttribute("data-title-" + lang);
+    if (next) title.textContent = next;
+  }
+})();
+</script>
 <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
   <link rel="icon" href="/assets/images/Icon2.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">

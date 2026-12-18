@@ -4,27 +4,29 @@
     <a class="topbar-brand" href="{{ home_path }}#about">{{ site.author.name }}</a>
 
     <nav class="top-nav" id="topNav" aria-label="Primary">
-      <a data-section="about" href="{{ home_path }}#about">About</a>
-      <a data-section="experience" href="{{ home_path }}#experience">Experience</a>
-      <a data-section="project" href="{{ home_path }}#project">Featured</a>
-      <a data-section="work" href="{{ home_path }}#work">Projects</a>
-      <a data-section="skills" href="{{ home_path }}#skills">Skills</a>
-      <a data-section="education" href="{{ home_path }}#education">Education</a>
-      <a data-section="contact" href="{{ home_path }}#contact">Contact</a>
+      <a data-section="about" href="{{ home_path }}#about">{% include t.html key="nav_about" %}</a>
+      <a data-section="experience" href="{{ home_path }}#experience">{% include t.html key="nav_experience" %}</a>
+      <a data-section="work" href="{{ home_path }}#work">{% include t.html key="nav_projects" %}</a>
+      <a data-section="skills" href="{{ home_path }}#skills">{% include t.html key="nav_skills" %}</a>
+      <a data-section="education" href="{{ home_path }}#education">{% include t.html key="nav_education" %}</a>
+      <a data-section="contact" href="{{ home_path }}#contact">{% include t.html key="nav_contact" %}</a>
     </nav>
 
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobilePanel">Menu</button>
+    <div class="topbar-tools">
+      {% include lang-switch.html %}
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobilePanel" data-label-open-en="Close" data-label-open-fr="Fermer" data-label-closed-en="Menu" data-label-closed-fr="Menu">Menu</button>
+    </div>
   </div>
 </header>
 
 <div class="mobile-panel" id="mobilePanel">
-  <a data-section="about" href="{{ home_path }}#about">About</a>
-  <a data-section="experience" href="{{ home_path }}#experience">Experience</a>
-  <a data-section="project" href="{{ home_path }}#project">Featured</a>
-  <a data-section="work" href="{{ home_path }}#work">Projects</a>
-  <a data-section="skills" href="{{ home_path }}#skills">Skills</a>
-  <a data-section="education" href="{{ home_path }}#education">Education</a>
-  <a data-section="contact" href="{{ home_path }}#contact">Contact</a>
+  {% include lang-switch.html %}
+  <a data-section="about" href="{{ home_path }}#about">{% include t.html key="nav_about" %}</a>
+  <a data-section="experience" href="{{ home_path }}#experience">{% include t.html key="nav_experience" %}</a>
+  <a data-section="work" href="{{ home_path }}#work">{% include t.html key="nav_projects" %}</a>
+  <a data-section="skills" href="{{ home_path }}#skills">{% include t.html key="nav_skills" %}</a>
+  <a data-section="education" href="{{ home_path }}#education">{% include t.html key="nav_education" %}</a>
+  <a data-section="contact" href="{{ home_path }}#contact">{% include t.html key="nav_contact" %}</a>
   <div class="socials">
     <a href="{{ site.author.github }}" target="_blank" rel="noopener">GitHub</a>
     <a href="{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
