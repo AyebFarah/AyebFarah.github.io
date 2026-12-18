@@ -110,7 +110,9 @@ layout: default
 <section class="screen reveal" id="work">
   <div class="section-head"><h2>Other projects</h2><div class="section-line"></div></div>
   <div class="proj-stack">
-    {% assign other_projects = site.projects | where_exp: "p", "p.featured != true" | sort: "order" %}
+    {% assign curated_projects = site.projects | where_exp: "p", "p.featured != true" | sort: "order" %}
+    {% assign synced_projects = site.github_projects | sort: "order" %}
+    {% assign other_projects = curated_projects | concat: synced_projects %}
     {% for project in other_projects %}
       {% include project-card.html project=project %}
     {% endfor %}

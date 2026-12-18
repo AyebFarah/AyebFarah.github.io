@@ -6,6 +6,9 @@
     {% if include.project.github %}
       &nbsp;|&nbsp;<a href="{{ include.project.github }}" target="_blank" rel="noopener">View repo &#8599;</a>
     {% endif %}
+    {% if include.project.homepage %}
+      &nbsp;|&nbsp;<a href="{{ include.project.homepage }}" target="_blank" rel="noopener">Live site &#8599;</a>
+    {% endif %}
   </div>
   <div class="tags">
     {% for tag in include.project.tags %}<span class="tag">{{ tag }}</span>{% endfor %}

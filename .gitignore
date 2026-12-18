@@ -1,6 +1,9 @@
 # Jekyll generated website output
 _site/
 
+# Project pages generated from GitHub at build time
+_github_projects/
+
 # Jekyll and Sass caches
 .sass-cache/
 .jekyll-cache/

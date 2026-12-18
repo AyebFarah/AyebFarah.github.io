@@ -39,6 +39,10 @@ collections:
   projects:
     output: true
     permalink: /projects/:path/
+  # Filled at build time by scripts/sync_github_projects.py. Not committed.
+  github_projects:
+    output: true
+    permalink: /projects/:path/
 
 defaults:
   - scope:
@@ -50,6 +54,11 @@ defaults:
       type: "projects"
     values:
       layout: "project"
+  - scope:
+      path: ""
+      type: "github_projects"
+    values:
+      layout: "project"
 
 plugins:
   - jekyll-seo-tag
@@ -59,3 +68,4 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  - scripts

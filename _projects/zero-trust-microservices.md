@@ -2,7 +2,7 @@
 title: "Zero-Trust Security for Microservices"
 order: 2
 featured: false
-github: "https://github.com/AyebFarah/Zero-trust-microservices"
+github: "https://github.com/AyebFarah/Zero-trust-microservices-Project"
 tags: [Kubernetes, Istio, Keycloak, OPA, Falco]
 excerpt: >-
   A Zero-Trust microservices platform with real-time trust evaluation,
