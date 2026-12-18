@@ -2,4 +2,4 @@
 # The profile repo, this GitHub Pages repo, forks, and archived repos are always skipped.
 # A repo is added only when it has a GitHub description or a README.
 # Remove a name from this list to show that repo again.
-exclude: []
+exclude: ["SaveMe", "PL"]
